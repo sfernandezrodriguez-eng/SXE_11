@@ -99,15 +99,14 @@ Exportaciones en formato `.xlsx` guardadas en `datos/exportacion/`, incluyendo u
 | Facturas emitidas | `6` (cabeceras) | `6` | Sin diferencia (numeradas `F2026-0101` a `F2026-0106`) |
 | Facturas recibidas | `5` (cabeceras) | `5` | Sin diferencia (5 proveedores contabilizados) |
 
-- **Verificación de tres contactos al azar (NIF, dirección, teléfono):** `[PENDIENTE DE COMPLETAR]`.
-- **Suma de totales de facturas emitidas en Odoo frente a la tabla del apartado 7:** `[PENDIENTE DE COMPLETAR]`.
-- **Exportación para la gestoría:** `[PENDIENTE DE COMPLETAR — indicar fichero y campos exportados (ej. nombre, NIF y dirección)]`.
-
+- **Verificación de tres contactos al azar (NIF, dirección, teléfono):**.
+- **Suma de totales de facturas emitidas en Odoo frente a la tabla del apartado 7:**.
+- **Exportación para la gestoría:**.
 ## 7. Ejercicio 7. Módulo adicional
 
-- **Módulo elegido:** `[PENDIENTE DE COMPLETAR — Proyectos / Punto de venta / Empleados]`.
-- **Motivo de elección y encaje en Odoo 19 Community:** `[PENDIENTE DE COMPLETAR]`.
-- **Datos introducidos del supuesto:** `[PENDIENTE DE COMPLETAR]`.
+- **Módulo elegido:**.
+- **Motivo de elección y encaje en Odoo 19 Community:**.
+- **Datos introducidos del supuesto:**.
 
 ![Configuración y datos del módulo adicional](imagenes/64.png)
 
@@ -129,4 +128,4 @@ Exportaciones en formato `.xlsx` guardadas en `datos/exportacion/`, incluyendo u
 
 - **Herramienta utilizada:** Asistente de IA (Gemini).
 - **Para qué se usó:** revisión guiada de pantallas de facturación, comprobación de cuentas contables, impuestos (IVA, recargo de equivalencia e IRPF), estructura de copia de seguridad `.zip` y redacción inicial de este `README.md`.
-- **Qué se revisó o cambió de su salida:** `[PENDIENTE DE COMPLETAR — indica qué comprobaste por tu cuenta, qué datos ajustaste en Odoo y qué completaste manualmente en este documento]`.
+- **Qué se revisó o cambió de su salida:**.
